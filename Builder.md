@@ -18,6 +18,7 @@ enum PaymentOrderError {
     case invalidAmount
     case missingAmount
     case invalidRecipient
+    case missingRecipient
 }
 
 struct PaymentOrder {
