@@ -29,7 +29,6 @@ struct PaymentOrder {
 
 protocol PaymentOrderBuilder {
     var amount: Parsed<Double> { get set }
-    var currency: Currency? { get set }
     var recipient: String? { get set }
     var note: String? { get set }
     func build() -> Result<PaymentOrder, CompositeError<PaymentOrderError>>
